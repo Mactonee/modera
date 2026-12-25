@@ -1,0 +1,171 @@
+/* MODERA Unique Editorial Design System — Light (Ivory Atelier) & Dark (Noir Runway) */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Core Brand & Surfaces */
+  --bg: #FFFFFF;
+  --bg-canvas: #FBF9F5;
+  --bg-soft: #F4F1EB;
+  --bg-elevated: #FFFFFF;
+  --bg-input: #FFFFFF;
+  --surface-invert: #141414;
+  --text-invert: #F6F3EC;
+  --glass-header: rgba(251, 249, 245, 0.88);
+
+  /* Ink & Borders */
+  --text: #141414;
+  --text-secondary: #4A4844;
+  --text-muted: #757068;
+  --border: #E5E0D7;
+  --border-strong: #CEC7BA;
+
+  /* Brand Accents */
+  --accent: #C8BBA9;
+  --accent-strong: #8E7D67;
+  --accent-soft: #EFECE5;
+  --accent-ink: #5B4D3A;
+
+  /* Compatibility aliases */
+  --color-black: var(--text);
+  --color-ivory: var(--bg-soft);
+  --color-white: var(--bg-elevated);
+  --color-beige: var(--accent);
+  --color-beige-dark: var(--accent-strong);
+  --color-beige-light: var(--accent-soft);
+  --color-charcoal: var(--text-secondary);
+  --color-muted: var(--text-muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  /* Semantic Status Colors */
+  --color-success: #265938;
+  --color-success-bg: #EBF4EE;
+  --color-success-border: #BDD6C4;
+  --color-warning: #8A5D0E;
+  --color-warning-bg: #FCF4E4;
+  --color-warning-border: #EBD3A3;
+  --color-danger: #9B2C2C;
+  --color-danger-bg: #FBEAEA;
+  --color-danger-border: #E8C0C0;
+  --color-info: #234978;
+  --color-info-bg: #ECF2FA;
+  --color-info-border: #C3D4EB;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 16px rgba(20, 20, 20, 0.05);
+  --shadow-md: 0 16px 42px rgba(20, 20, 20, 0.09);
+  --shadow-lg: 0 28px 70px rgba(20, 20, 20, 0.16);
+
+  /* Always-dark cinema band */
+  --cinema-bg: #111110;
+  --cinema-surface: #1A1A18;
+  --cinema-text: #F5F1E9;
+  --cinema-muted: rgba(245, 241, 233, 0.72);
+  --cinema-border: rgba(245, 241, 233, 0.16);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.72rem;
+  --text-sm: 0.85rem;
+  --text-base: 0.94rem;
+  --text-md: 1.06rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.6rem;
+  --text-2xl: 2.2rem;
+  --text-3xl: 3rem;
+  --text-hero: clamp(3rem, 6.2vw, 5.4rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5.25rem;
+  --space-24: 6.5rem;
+
+  /* Layout */
+  --container-max: 1400px;
+  --container-narrow: 980px;
+  --header-height: 76px;
+  --topbar-height: 32px;
+
+  /* Radii */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms var(--ease);
+  --t-base: 300ms var(--ease);
+  --t-slow: 560ms var(--ease);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-header: 40;
+  --z-dropdown: 60;
+  --z-backdrop: 80;
+  --z-drawer: 90;
+  --z-modal: 100;
+  --z-toast: 140;
+}
+
+/* Dark Mode — Noir Runway */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0E0E0D;
+  --bg-canvas: #121210;
+  --bg-soft: #191917;
+  --bg-elevated: #1E1E1B;
+  --bg-input: #141412;
+  --surface-invert: #F3EFE7;
+  --text-invert: #141413;
+  --glass-header: rgba(14, 14, 13, 0.86);
+
+  --text: #F4F0E8;
+  --text-secondary: #C7C1B6;
+  --text-muted: #989185;
+  --border: #2C2B27;
+  --border-strong: #434039;
+
+  --accent: #D6C4AC;
+  --accent-strong: #C4AF92;
+  --accent-soft: #262420;
+  --accent-ink: #E5D7C3;
+
+  --color-success: #79C791;
+  --color-success-bg: #17271C;
+  --color-success-border: #2B4B35;
+  --color-warning: #E5B968;
+  --color-warning-bg: #292114;
+  --color-warning-border: #4F3E1E;
+  --color-danger: #EE8B8B;
+  --color-danger-bg: #2C1717;
+  --color-danger-border: #552A2A;
+  --color-info: #8BB6E8;
+  --color-info-bg: #162230;
+  --color-info-border: #28405D;
+
+  --shadow-sm: 0 4px 18px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 28px 76px rgba(0, 0, 0, 0.68);
+
+  --cinema-bg: #080807;
+  --cinema-surface: #131311;
+  --cinema-text: #F5F1E9;
+  --cinema-muted: rgba(245, 241, 233, 0.72);
+  --cinema-border: rgba(245, 241, 233, 0.14);
+}
